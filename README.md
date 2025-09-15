@@ -195,5 +195,3 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
         ```
     -   Follow the on-screen instructions to add Poetry to your shell's PATH.
     -   Close and reopen your terminal, then type `poetry --version` to verify it's installed.
-#   G u n B O T - Q u a n t  
- 
